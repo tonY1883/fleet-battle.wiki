@@ -1,4 +1,3 @@
-# ~~Noobs Guide~~ Tutorial
 
 Welcome to *Fleet Battle*, an interactive game inspired by the classic board game *Battleship*!
 
