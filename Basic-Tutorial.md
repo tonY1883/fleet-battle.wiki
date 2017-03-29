@@ -6,7 +6,7 @@ This guide will walk you through the basic instructions, if you haven't played *
 
 Before we actually start the game, there are a few things to setup first.
 
-#### Game modes
+### Game modes
 
 [img]
 
@@ -14,7 +14,7 @@ Before we actually start the game, there are a few things to setup first.
 
 If you are curious about the others, you may take a look at the *Game Modes* page. It just that we don't suggest you to start right with those.
 
-#### Difficulty
+### Difficulty
 Called *Enemy Strength* in game, this sets how capable the AI will be.
 
 [img]
@@ -23,7 +23,7 @@ If it's the first time you see a game like this, start with *Inferior* first. If
 
 The others are not available now. It will take sometime before the Dev of this game comes up with something better than themselves.   
 
-#### Placing ships
+### Placing ships
 
 If you have ever played *Battleship* before, you may be familiar with the interface : two square of map with grid sectors on it, one for you , and one for your enemy.
 
@@ -52,7 +52,7 @@ A counter will show you how many ships you still have. You don't have to place t
 [img]
 
 After you are done assembling your fleet, click "Start Battle" to bring your fleet to the battlefield! 
-#### The Fight Begins
+### The Fight Begins
 
 When your ship is ready to attack the enemy, a red light will flash to prompt you to choose a coordinate to attack.
 
