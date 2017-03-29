@@ -2,7 +2,7 @@
 Welcome to *Fleet Battle*, an interactive game inspired by the classic board game *Battleship*!
 
 This guide will walk you through the basic instructions, if you haven't played *Fleet Battle* before (Or if you had but forgot how to).
-# Game setup
+## Game setup
 
 Before we actually start the game, there are a few things to setup first.
 
