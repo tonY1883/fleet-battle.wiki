@@ -1,5 +1,5 @@
 
-Welcome to *Warships:Line of battle*, an interactive game inspired by the classic board game *Battleship*!
+Welcome to *Warships:Line of Battle*, an interactive game inspired by the classic board game *Battleship*!
 
 This guide will walk you through the basic instructions, if you haven't played *Fleet Battle* before (Or if you had but forgot how to).
 ## Game setup
@@ -10,7 +10,7 @@ Before we actually start the game, there are a few things to setup first.
 
 [img]
 
-*Warships:Line of battle* offers a few game modes, and you can see them on the start up screen. For a ~~noob~~starter like you, we suggest you to choose *Skirmish*. If you have played the Original *Battleship* before, maybe you can start with *Classic* mode to get your feelings back.
+*Warships:Line of Battle* offers a few game modes, and you can see them on the start up screen. For a ~~noob~~starter like you, we suggest you to choose *Skirmish*. If you have played the Original *Battleship* before, maybe you can start with *Classic* mode to get your feelings back.
 
 If you are curious about the others, you may take a look at the *Game Modes* page. It just that we don't suggest you to start right with those.
 
