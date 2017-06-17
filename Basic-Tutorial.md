@@ -12,7 +12,7 @@ Before we actually start the game, there are a few things to setup first.
 
 *Warships:Line of Battle* offers a few game modes, and you can see them on the start up screen. For a ~~noob~~starter like you, we suggest you to choose *Skirmish*. If you have played the Original *Battleship* before, maybe you can start with *Classic* mode to get your feelings back.
 
-If you are curious about the others, you may take a look at the *Game Modes* page. It just that we don't suggest you to start right with those.
+If you are curious about the others, you may take a look at the [*Game Modes*](https://github.com/tonY1883/fleet-battle/wiki/Game-Modes) page. It just that we don't suggest you to start right with those.
 
 ### Difficulty
 Called *Enemy Strength* in game, this sets how capable the AI will be.
