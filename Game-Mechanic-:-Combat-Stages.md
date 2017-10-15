@@ -45,4 +45,4 @@ Here is a brief table about the number of attack each turn for different ship cl
 Notice that aircraft carriers are not affected by the form of engagement: they provide 1 attack in their turn no matter what the form is.
 
 
-But how to sunk a ship with all these attacks? See the page for [Damage Calculations](https://github.com/tonY1883/fleet-battle/wiki/Damage-Calculations)
+But how to sunk a ship with all these attacks? See the page for [Damage Calculations](https://github.com/tonY1883/fleet-battle/wiki/Game-Mechanic:-Damage-Calculation-and-Victory-Condition)
